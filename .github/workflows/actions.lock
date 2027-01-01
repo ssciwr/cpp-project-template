@@ -5,7 +5,7 @@ version: 'v0.0.3'
 workflows:
     '.github/workflows/ci.yml':
         - 'actions/checkout@v7.0.1'
-        - 'codecov/codecov-action@v7.1.1'
+        - 'codecov/codecov-action@v7.2.0'
         - 'ssciwr/doxygen-install@v2.0.4'
     '.github/workflows/verify_lockfile.yml':
         - 'actions/checkout@v7.0.1'
@@ -21,20 +21,20 @@ dependencies:
         commit: 'sha1-ed597411d8f924073f98dfc5c65a23a2325f34cd'
         owner_id: 44036562
         repo_id: 205262760
-    'codecov/codecov-action@v7.1.1':
-        ref: 'v7.1.1'
-        commit: 'sha1-303a32d7a59b442fa8d48b6a1cc6825c09c847a5'
+    'codecov/codecov-action@v7.2.0':
+        ref: 'v7.2.0'
+        commit: 'sha1-84b928902c8a96b3233d9019a0c1384c2a593d32'
         owner_id: 8226205
         repo_id: 200299178
         uses:
             - 'actions/github-script@ed597411d8f924073f98dfc5c65a23a2325f34cd'
-    'ssciwr/doxygen-install@v2.0.4':
-        ref: 'v2.0.4'
-        commit: 'sha1-fd93124e8e362a6d3d5729760a200a5478a6b0e1'
-        owner_id: 72866102
-        repo_id: 617871416
     'github/gh-actions-lock@verify/v0.5.1':
         ref: 'verify/v0.5.1'
         commit: 'sha1-5fa07d19c267d19e29f4341f10fdf7f516375038'
         owner_id: 9919
         repo_id: 1217640442
+    'ssciwr/doxygen-install@v2.0.4':
+        ref: 'v2.0.4'
+        commit: 'sha1-fd93124e8e362a6d3d5729760a200a5478a6b0e1'
+        owner_id: 72866102
+        repo_id: 617871416
